@@ -52,3 +52,14 @@
 - `CLAUDE.md` 只保留 Claude Code 入口
 - 產品規則不得複製回相容入口
 - 漂移檢查確認相容入口只含導向規則
+
+## ai-company 共用入口
+
+從獨立 Git 或 worktree 工作時，先核對 `~/Doc/ai-company/AGENTS.md`，再按需要讀取公司方法。
+
+- 產品規劃用 `~/Doc/ai-company/.agents/skills/company-product/SKILL.md`。
+- 修改前依 `~/Doc/ai-company/.agents/skills/company-impact/SKILL.md` 核對實際影響。
+- 規格工作用 `~/Doc/ai-company/.agents/skills/company-spec/SKILL.md`。
+- 跨層唯讀審查用 `~/Doc/ai-company/.agents/skills/company-alignment/SKILL.md`。
+
+公司來源缺失時，繼續本 Git 可獨立完成的通用工作。列明缺口，只暫停依賴公司規則的操作。
