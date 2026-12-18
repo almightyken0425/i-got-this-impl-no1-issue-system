@@ -11,13 +11,14 @@
 - Spec git 仲裁資料與邏輯
 - Design git 仲裁視覺與互動
 - 本 repo 跟進兩側定案
-- 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
 ## 實作邊界
 
-- 根目錄管理 npm workspaces
+- 根目錄管理 npm workspaces。工單系統使用 Node.js 與 TypeScript，資料庫為 PostgreSQL，認證使用自帶帳密。
+- 工作流程、變更歷史及篩選的實作與測試位置見[功能對照](implementation_evidence.md)。
 - `packages/server/` 承載單體伺服器
 - `packages/server/src/domain/` 保持純函式
 - `packages/server/src/db/` 是資料庫邊界
